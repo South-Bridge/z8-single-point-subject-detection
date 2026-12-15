@@ -11,13 +11,13 @@ Inputs (this repo):
   data/core_lite.bin           menu/UI-only resident core (1,552 B)
   data/core-lite-hooks.json    33 hook words
   data/arena_v35.bin           relocated arena (producer shim + Z9 slice + dual-box stub)
-  data/patches-lite.json       26 patches (identity tag 04.47.l1)
+  data/patches-lite.json       22 patches (identity tag 04.47.l1)
 
 User supplies:
   --stock-main  re/stock_main.bi  SHA256 2b43a31c...
 
 Output SHA256:
-  84c9b6f66dcd33dacfe89fe98ca61249df79e88c8d6b01cbdab727ac73df493f
+  3f74782100f827c73283ca106907779cfbf6716e65f9e4ef80af49567771ad48
 """
 import argparse
 import hashlib
@@ -27,7 +27,7 @@ from pathlib import Path
 BASE = 0x40160000
 MAIN_LEN = 81807709
 STOCK_SHA = '2b43a31c9de838f84b12416de4348a7004e65be07f853ec56ec2b10f3a8e3853'
-TARGET_SHA = '84c9b6f66dcd33dacfe89fe98ca61249df79e88c8d6b01cbdab727ac73df493f'
+TARGET_SHA = '3f74782100f827c73283ca106907779cfbf6716e65f9e4ef80af49567771ad48'
 CODE_AT = 0x40000
 ARENA_AT = 0x84000
 BOOT_END = 0x40000

@@ -68,7 +68,7 @@ test record and open items: [`docs/06-dynamic-area.md`](docs/06-dynamic-area.md)
 #    recommended, no Fenestra runtime:
 python3 tools/build_v36lite.py --stock-main /path/to/stock_main.bi --out z8-af0447-fenestra-v36lite.main
 # expected SHA256:
-#   84c9b6f66dcd33dacfe89fe98ca61249df79e88c8d6b01cbdab727ac73df493f
+#   3f74782100f827c73283ca106907779cfbf6716e65f9e4ef80af49567771ad48
 
 #    full Fenestra runtime (debug build):
 python3 tools/build_v35.py --stock-main /path/to/stock_main.bi --out z8-af0447-fenestra-v35.main
@@ -165,7 +165,7 @@ GPL-3.0. See `LICENSE`.
 #    推荐：不含 Fenestra 运行时的精简版
 python3 tools/build_v36lite.py --stock-main /path/to/stock_main.bi --out z8-af0447-fenestra-v36lite.main
 # 期望 SHA256：
-#   84c9b6f66dcd33dacfe89fe98ca61249df79e88c8d6b01cbdab727ac73df493f
+#   3f74782100f827c73283ca106907779cfbf6716e65f9e4ef80af49567771ad48
 
 #    完整 Fenestra 运行时（调试版）：
 python3 tools/build_v35.py --stock-main /path/to/stock_main.bi --out z8-af0447-fenestra-v35.main

@@ -68,6 +68,8 @@ Summary of this project's writes relative to the official MAIN:
   combined firmware.
 - Do **not** combine with the experimental HUD-icon patches from this project's history; they
   were proven wrong (see `docs/05-known-issues.md`).
-- The 4 "carrier" data words in `data/patches.json` are leftovers from an earlier persistence
-  attempt; they are functionally inert. Drop them only after re-verifying the final SHA
-  changes accordingly.
+- The 4 "carrier" data words were removed from `data/patches-lite.json`: they redirect the
+  storage pointers of two live DS entries (`0x0200054B`, `0x02001D76`) in the item table
+  `0x4400A5C0` to boot-template-overwritten shadows, which breaks the persistence of those
+  settings (notably the "Extended menu banks" switch). See `docs/01-mechanism.md` § 3.
+  Mergers that still carry the old words should drop them and re-derive their final SHA.

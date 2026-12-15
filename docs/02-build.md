@@ -25,7 +25,7 @@ python3 tools/build_v36lite.py --stock-main stock_main.bi --out z8-af0447-fenest
 Expected output:
 
 ```
-result SHA256: 84c9b6f66dcd33dacfe89fe98ca61249df79e88c8d6b01cbdab727ac73df493f
+result SHA256: 3f74782100f827c73283ca106907779cfbf6716e65f9e4ef80af49567771ad48
 ```
 
 Full Fenestra runtime (debug build, 278,310-byte core with PTP/observer):

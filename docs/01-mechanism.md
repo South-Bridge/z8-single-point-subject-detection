@@ -60,7 +60,7 @@ Toggle stub (`0x401E43E0`, 116 B) does:
 3. native settings transaction: acquire `0x41014524` → record `0x4101438C` → push `0x41014200`;
 4. rebuild `x30` and return to `0x40F414F0`.
 
-Additionally, 4 data words point the two "carrier" descriptors at the new mask words (leftover from an earlier attempt; harmless and kept for byte-exact reproduction).
+~~Additionally, 4 data words pointed the two "carrier" descriptors at the new mask words (leftover from an earlier attempt; harmless and kept for byte-exact reproduction).~~ **Removed in the current build.** Those 4 words are entries in the DS item table (`0x4400A5C0`, 0x18-byte records), not private descriptors: `0x4400B840/0x4400B848` are the *storage* and *default-template* fields of DS entry `0x0200054B` and `0x44013790/0x44013798` those of DS entry `0x02001D76` — two live camera settings. DS entry `0x0200054B` is the "Extended menu banks" switch: its reads/writes go through the settings engine (`0x41012C84` -> `0x4101553C`), which resolves the storage address from the item table. Redirecting it to `0xA02A60670` (an initialisation-segment word that the boot template `0x44ECB668` overwrites on every power-up, and which is outside every serialized settings range) made the switch read/write a volatile shadow: the session value appeared ON, the never-written real storage stayed 0, and after reboot the switch returned to OFF. Real-camera symptom: "Extended menu banks" resets to OFF after every power cycle. Removing the 4 words restores both entries to stock; the mask persistence is unaffected (it relies on the gap location plus the block save/restore, not on these descriptors).
 
 ## 4. Arena
 

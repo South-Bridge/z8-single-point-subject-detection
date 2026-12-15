@@ -199,42 +199,6 @@
    "old_hex": "30332e31312e6230",
    "new_hex": "30342e34372e6c31",
    "note": "EG trailer identity tag"
-  },
-  {
-   "name": "carrier_photo_storage",
-   "va": "0x44013790",
-   "file_offset": "0x3eb3790",
-   "width": 8,
-   "old_hex": "f402d7030a000000",
-   "new_hex": "6c06a6020a000000",
-   "note": "carrier 0x02001D76 storage -> AF mask photo word"
-  },
-  {
-   "name": "carrier_photo_aux",
-   "va": "0x44013798",
-   "file_offset": "0x3eb3798",
-   "width": 4,
-   "old_hex": "c4930344",
-   "new_hex": "6cb6ec44",
-   "note": "carrier aux -> default template"
-  },
-  {
-   "name": "carrier_video_storage",
-   "va": "0x4400B840",
-   "file_offset": "0x3eab840",
-   "width": 8,
-   "old_hex": "c881d4030a000000",
-   "new_hex": "7006a6020a000000",
-   "note": "carrier 0x0200054B storage -> AF mask video word"
-  },
-  {
-   "name": "carrier_video_aux",
-   "va": "0x4400B848",
-   "file_offset": "0x3eab848",
-   "width": 4,
-   "old_hex": "f0e30244",
-   "new_hex": "70b6ec44",
-   "note": "carrier aux -> default template"
   }
  ]
 }
